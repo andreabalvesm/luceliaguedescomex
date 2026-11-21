@@ -2463,6 +2463,15 @@ h1, h2, h3, h4 {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
+    flex-shrink: 0;
+}
+
+.cta-actions .cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    white-space: nowrap;
 }
 
 .whatsapp-button {
