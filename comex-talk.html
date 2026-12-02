@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMEX TALK – 20 de dezembro | Lucélia Guedes COMEX</title>
+    <meta name="description" content="COMEX TALK com Lucélia Guedes, dia 20 de dezembro. Aprenda o caminho da exportação, da decisão de exportar ao primeiro cliente internacional, mesmo sendo uma pequena empresa.">
+    <meta property="og:title" content="COMEX TALK – Exportar: você também pode">
+    <meta property="og:description" content="Dia 20 de dezembro. Da decisão de exportar ao primeiro cliente internacional, com Lucélia Guedes.">
+    <meta property="og:image" content="assets/12.jpg">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ─── Page-specific styles ─── */
+        .talk-topbar {
+            position: relative;
+            z-index: 1001;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-soft) 100%);
+            color: #132d3d;
+            text-align: center;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.55rem 1rem;
+        }
+        .talk-topbar a { text-decoration: underline; }
+
+        .talk-hero .hero-content { min-height: 0; }
+        .talk-hero h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
+        .talk-hero h1 em { font-style: normal; color: var(--gold-soft); }
+
+        .talk-date {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            margin: 1.4rem 0 0.2rem;
+            padding: 0.8rem 1.2rem;
+            border: 1px solid rgba(215,168,90,0.4);
+            border-radius: 18px;
+            background: rgba(215,168,90,0.08);
+        }
+        .talk-date-day {
+            font-family: var(--font-heading);
+            font-size: 2.6rem;
+            font-weight: 800;
+            line-height: 1;
+            color: var(--gold-soft);
+        }
+        .talk-date-text strong { display: block; font-family: var(--font-heading); font-size: 1.1rem; }
+        .talk-date-text span { color: var(--muted); font-size: 0.9rem; }
+
+        .countdown { display: flex; gap: 0.7rem; margin: 1.2rem 0 1.6rem; }
+        .countdown-item {
+            min-width: 72px;
+            text-align: center;
+            padding: 0.7rem 0.5rem;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--line);
+        }
+        .countdown-item strong { display: block; font-family: var(--font-heading); font-size: 1.7rem; line-height: 1.1; }
+        .countdown-item span { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08rem; }
+
+        .hero-trust {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1.2rem;
+            margin-top: 1.2rem;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        .hero-trust i { color: var(--gold); margin-right: 0.35rem; }
+
+        .talk-section { padding: 6rem 0; }
+        .talk-section.alt { background: linear-gradient(180deg, #0f2b39 0%, #0d1f2c 100%); }
+        .talk-section .section-header { margin-bottom: 3rem; }
+        .talk-section .section-header p { color: var(--muted); max-width: 680px; margin: 0.8rem auto 0; }
+        .section-cta { text-align: center; margin-top: 2.8rem; }
+        .section-cta small { display: block; margin-top: 0.8rem; color: var(--muted); font-size: 0.85rem; }
+
+        /* Custo do erro */
+        .cost-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .cost-card {
+            background: rgba(255,255,255,0.02);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 2rem 1.6rem;
+        }
+        .cost-card i {
+            font-size: 1.5rem;
+            color: #e77b6b;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .cost-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+        .cost-card p { color: var(--muted); font-size: 0.95rem; }
+
+        /* Antes x depois */
+        .shift-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .shift-card { border-radius: 22px; padding: 2rem 1.8rem; border: 1px solid var(--line); }
+        .shift-card.before { background: rgba(255,255,255,0.02); }
+        .shift-card.after { background: rgba(215,168,90,0.08); border-color: rgba(215,168,90,0.4); }
+        .shift-card h3 { font-size: 1.2rem; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.6rem; }
+        .shift-card ul { display: flex; flex-direction: column; gap: 0.75rem; }
+        .shift-card li { display: flex; gap: 0.7rem; }
+        .shift-card.before li { color: var(--muted); }
+        .shift-card.before li i { color: #e77b6b; margin-top: 0.4rem; font-size: 0.85rem; }
+        .shift-card.after li i { color: var(--gold); margin-top: 0.4rem; font-size: 0.85rem; }
+
+        /* Módulos */
+        .module-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .module-card {
+            background: rgba(255,255,255,0.02);
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--gold);
+            border-radius: 22px;
+            padding: 2rem 1.5rem;
+        }
+        .module-card .flow-circle { margin-bottom: 1rem; }
+        .module-card .module-label { color: var(--gold-soft); font-size: 0.75rem; letter-spacing: 0.12rem; text-transform: uppercase; font-weight: 700; }
+        .module-card h3 { font-size: 1.2rem; margin: 0.3rem 0 0.7rem; }
+        .module-card p { color: var(--muted); font-size: 0.95rem; }
+
+        /* Para quem é / não é */
+        .fit-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 1.5rem; }
+        .fit-card { background: rgba(255,255,255,0.02); border: 1px solid var(--line); border-radius: 22px; padding: 2rem 1.8rem; }
+        .fit-card h3 { font-size: 1.2rem; margin-bottom: 1.2rem; }
+        .fit-card ul { display: flex; flex-direction: column; gap: 0.75rem; }
+        .fit-card li { display: flex; gap: 0.7rem; }
+        .fit-card li i { margin-top: 0.4rem; font-size: 0.85rem; color: var(--gold); }
+        .fit-card.not li { color: var(--muted); }
+        .fit-card.not li i { color: #e77b6b; }
+
+        /* Autoridade */
+        .authority-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: center; }
+        .authority-photo { border-radius: 22px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
+        .authority-text p { color: var(--muted); margin-bottom: 1rem; }
+        .authority-text h2 { font-size: clamp(2rem, 3vw, 2.6rem); margin-bottom: 1rem; }
+
+        /* Oferta */
+        .offer-box {
+            max-width: 760px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            border-radius: 26px;
+            overflow: hidden;
+            border: 1px solid rgba(215,168,90,0.45);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.35), 0 0 0 6px rgba(215,168,90,0.06);
+            background: rgba(255,255,255,0.02);
+        }
+        .offer-stack { padding: 2.2rem 2rem; }
+        .offer-stack h3 { font-size: 1.3rem; margin-bottom: 1.2rem; }
+        .offer-stack ul { display: flex; flex-direction: column; gap: 0.8rem; }
+        .offer-stack li { display: flex; gap: 0.7rem; }
+        .offer-stack li i { color: var(--gold); margin-top: 0.35rem; }
+        .offer-stack li span small { display: block; color: var(--muted); font-size: 0.85rem; }
+        .offer-box .course-featured-buy { border-left: 1px solid rgba(215,168,90,0.25); }
+        .offer-date-note { margin-top: 1rem; font-size: 0.85rem; color: var(--gold-soft); font-weight: 600; }
+
+        /* Garantia */
+        .guarantee-box {
+            max-width: 760px;
+            margin: 3rem auto 0;
+            display: flex;
+            gap: 1.6rem;
+            align-items: center;
+            padding: 1.8rem 2rem;
+            border-radius: 22px;
+            border: 1px dashed rgba(215,168,90,0.5);
+            background: rgba(215,168,90,0.06);
+        }
+        .guarantee-seal {
+            flex-shrink: 0;
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-soft) 100%);
+            color: #132d3d;
+            font-family: var(--font-heading);
+            line-height: 1;
+        }
+        .guarantee-seal strong { font-size: 2.2rem; }
+        .guarantee-seal span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08rem; text-transform: uppercase; }
+        .guarantee-box h3 { font-size: 1.25rem; margin-bottom: 0.4rem; }
+        .guarantee-box p { color: var(--muted); }
+
+        /* CTA final */
+        .talk-cta .cta-box h2 { color: #132d3d; }
+        .talk-cta .cta-box p { color: #132d3d; opacity: 0.85; margin-top: 0.8rem; max-width: 560px; }
+        .talk-cta .cta-actions .cta-button { background: #132d3d; color: var(--gold-soft); box-shadow: 0 12px 28px rgba(19,45,61,0.35); }
+
+        /* Botão fixo no celular */
+        .sticky-buy {
+            display: none;
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1100;
+            padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom));
+            background: rgba(6,19,29,0.96);
+            border-top: 1px solid rgba(215,168,90,0.35);
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.8rem;
+            transform: translateY(110%);
+            transition: transform 0.3s ease;
+        }
+        .sticky-buy.show { transform: translateY(0); }
+        .sticky-buy-info { line-height: 1.25; font-size: 0.8rem; color: var(--muted); }
+        .sticky-buy-info strong { display: block; color: var(--white); font-family: var(--font-heading); font-size: 1rem; }
+        .sticky-buy .cta-button { padding: 0.75rem 1.2rem; white-space: nowrap; font-size: 0.95rem; }
+
+        @media (max-width: 980px) {
+            .cost-grid, .module-grid, .shift-grid, .fit-grid { grid-template-columns: 1fr; }
+            .authority-grid { grid-template-columns: 1fr; }
+            .authority-photo { max-width: 360px; margin: 0 auto; }
+            .offer-box { grid-template-columns: 1fr; }
+            .offer-box .course-featured-buy { border-left: none; border-top: 1px solid rgba(215,168,90,0.25); }
+        }
+        @media (max-width: 640px) {
+            .talk-section { padding: 4rem 0; }
+            .countdown { gap: 0.45rem; }
+            .countdown-item { min-width: 0; flex: 1; }
+            .countdown-item strong { font-size: 1.35rem; }
+            .guarantee-box { flex-direction: column; text-align: center; padding: 1.6rem 1.3rem; }
+            .sticky-buy { display: flex; }
+            footer { padding-bottom: 5.5rem; }
+        }
+    </style>
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1131128866125974');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {content_name: 'COMEX TALK'});
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1131128866125974&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body class="comex-page">
+    <div class="talk-topbar">
+        <i class="fas fa-calendar-day" aria-hidden="true"></i> COMEX TALK acontece dia 20 de dezembro, às 9h · <a href="#oferta">Garanta sua vaga</a>
+    </div>
+
+    <nav class="navbar comex-navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">LUCÉLIA GUEDES <span>COMÉRCIO EXTERIOR E NEGÓCIOS INTERNACIONAIS</span></a>
+            <ul class="nav-links">
+                <li><a href="#conteudo">Conteúdo</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#lucelia">Quem é Lucélia</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+            </ul>
+            <a href="#oferta" class="cta-button nav-cta">Garantir minha vaga</a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO: promessa + data + CTA -->
+    <header class="hero comex-hero talk-hero" id="top">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">COMEX TALK • 20 DE DEZEMBRO ÀS 9H</span>
+                <h1>Sua empresa vendendo para fora do Brasil, <em>mesmo sendo pequena</em></h1>
+                <p class="hero-desc">No COMEX TALK, a Lucélia Guedes mostra o caminho completo da exportação, da decisão de exportar ao primeiro cliente internacional, com o método que já preparou mais de 1.000 empresas.</p>
+
+                <div class="talk-date">
+                    <span class="talk-date-day">20</span>
+                    <div class="talk-date-text">
+                        <strong>de dezembro</strong>
+                        <span>Domingo, às 9h</span>
+                    </div>
+                </div>
+
+                <div class="countdown" id="countdown" aria-label="Contagem regressiva para o COMEX TALK">
+                    <div class="countdown-item"><strong data-unit="dias">--</strong><span>dias</span></div>
+                    <div class="countdown-item"><strong data-unit="horas">--</strong><span>horas</span></div>
+                    <div class="countdown-item"><strong data-unit="min">--</strong><span>min</span></div>
+                    <div class="countdown-item"><strong data-unit="seg">--</strong><span>seg</span></div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#oferta" class="cta-button pulse">Quero garantir minha vaga</a>
+                    <a href="#conteudo" class="hero-secondary-btn">Ver o que vou aprender</a>
+                </div>
+                <div class="hero-trust">
+                    <span><i class="fas fa-shield-halved" aria-hidden="true"></i>Garantia de 7 dias</span>
+                    <span><i class="fas fa-lock" aria-hidden="true"></i>Pagamento seguro</span>
+                    <span><i class="fas fa-certificate" aria-hidden="true"></i>Certificado</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+                <div class="hero-photo-card">
+                    <img src="assets/12.jpg" alt="Lucélia Guedes, especialista em comércio exterior">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. DOR: identificação -->
+        <section class="talk-section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Você se identifica?</span>
+                    <h2>Você sabe que seu produto pode ir longe. Mas…</h2>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-item animate-card"><i class="fas fa-circle-question" aria-hidden="true"></i><p>“Não sei por onde começar a exportar.”</p></div>
+                    <div class="pain-item animate-card"><i class="fas fa-file-lines" aria-hidden="true"></i><p>“Documentação e regras parecem um labirinto.”</p></div>
+                    <div class="pain-item animate-card"><i class="fas fa-calculator" aria-hidden="true"></i><p>“Tenho medo de formar o preço errado e ter prejuízo.”</p></div>
+                    <div class="pain-item animate-card"><i class="fas fa-globe" aria-hidden="true"></i><p>“Não sei qual país escolher nem como achar compradores.”</p></div>
+                    <div class="pain-item animate-card"><i class="fas fa-handshake" aria-hidden="true"></i><p>“Já fui a feira, mas não fechei nenhum contrato.”</p></div>
+                    <div class="pain-item animate-card"><i class="fas fa-building" aria-hidden="true"></i><p>“Acho que exportar é só para empresa grande.”</p></div>
+                </div>
+                <p class="pain-close">Se você pensou “sou eu” em pelo menos uma dessas frases, o problema não é a sua empresa. <strong>É a falta de um caminho claro. E é isso que o COMEX TALK entrega.</strong></p>
+            </div>
+        </section>
+
+        <!-- 3. CUSTO DO ERRO: agitação -->
+        <section class="talk-section alt">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">O preço de tentar sozinho</span>
+                    <h2>Quanto custa errar na primeira exportação?</h2>
+                    <p>Quem tenta exportar na tentativa e erro costuma pagar caro pelos mesmos erros:</p>
+                </div>
+                <div class="cost-grid">
+                    <div class="cost-card animate-card">
+                        <i class="fas fa-arrow-trend-down" aria-hidden="true"></i>
+                        <h3>Preço mal calculado</h3>
+                        <p>Esquecer um custo, imposto ou frete transforma a primeira venda em prejuízo.</p>
+                    </div>
+                    <div class="cost-card animate-card">
+                        <i class="fas fa-box-archive" aria-hidden="true"></i>
+                        <h3>Carga parada</h3>
+                        <p>Um documento que falta pode deixar seu produto preso na alfândega, gerando custos todo dia.</p>
+                    </div>
+                    <div class="cost-card animate-card">
+                        <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+                        <h3>Tempo e oportunidades perdidas</h3>
+                        <p>Meses mirando o mercado errado enquanto o concorrente fecha o contrato que poderia ser seu.</p>
+                    </div>
+                </div>
+                <p class="pain-close">Um único erro desses pode custar muito mais que o COMEX TALK inteiro. <strong>Aprender o caminho antes é o investimento mais barato da sua exportação.</strong></p>
+            </div>
+        </section>
+
+        <!-- 4. TRANSFORMAÇÃO -->
+        <section class="talk-section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">A transformação</span>
+                    <h2>Como você entra e como você sai do COMEX TALK</h2>
+                </div>
+                <div class="shift-grid">
+                    <div class="shift-card before animate-card">
+                        <h3><i class="fas fa-circle-xmark" aria-hidden="true" style="color:#e77b6b"></i> Antes</h3>
+                        <ul>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Exportar parece distante e complicado</li>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Sem saber se a empresa está pronta</li>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Medo de errar preço e documentos</li>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Nenhum plano, só vontade</li>
+                        </ul>
+                    </div>
+                    <div class="shift-card after animate-card">
+                        <h3><i class="fas fa-circle-check" aria-hidden="true" style="color:var(--gold)"></i> Depois</h3>
+                        <ul>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Você entende cada etapa da exportação</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Diagnóstico de onde sua empresa está hoje</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Segurança para dar o primeiro passo</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Um plano de exportação para a sua empresa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTEÚDO -->
+        <section class="talk-section alt" id="conteudo">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">O que você vai aprender</span>
+                    <h2>O caminho da exportação em 3 módulos</h2>
+                    <p>Conteúdo direto ao ponto, em português e sem linguagem complicada.</p>
+                </div>
+                <div class="module-grid">
+                    <div class="module-card animate-card">
+                        <span class="flow-circle">1</span>
+                        <span class="module-label">Módulo 1</span>
+                        <h3>Exportação não é somente para grandes empresas</h3>
+                        <p>Por que pequenas e médias empresas também podem vender lá fora e o que muda quando você decide exportar.</p>
+                    </div>
+                    <div class="module-card animate-card">
+                        <span class="flow-circle">2</span>
+                        <span class="module-label">Módulo 2</span>
+                        <h3>Trilha da exportação</h3>
+                        <p>As etapas do processo, da preparação do produto até a chegada ao cliente internacional.</p>
+                    </div>
+                    <div class="module-card animate-card">
+                        <span class="flow-circle">3</span>
+                        <span class="module-label">Módulo 3</span>
+                        <h3>Plano de exportação</h3>
+                        <p>Como organizar mercado, preço, documentação e próximos passos em um plano prático para a sua empresa.</p>
+                    </div>
+                </div>
+                <div class="section-cta">
+                    <a href="#oferta" class="cta-button">Quero aprender o caminho</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROVA SOCIAL -->
+        <section class="testimonials talk-section" id="depoimentos">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Depoimentos</span>
+                    <h2>Quem já trabalhou com a Lucélia, recomenda</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="proof-card">
+                        <video controls preload="none" playsinline poster="assets/11.jpg">
+                            <source src="assets/prova_social/depoimento1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="proof-card proof-card-image">
+                        <img src="assets/prova_social/depoimento2.jpeg" alt="Mensagem de agradecimento da Aruak pelo trabalho de Lucélia Guedes" loading="lazy">
+                    </div>
+                    <div class="proof-card">
+                        <video controls preload="none" playsinline poster="assets/11.jpg">
+                            <source src="assets/prova_social/depoimento3.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="approvals" id="clientes">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Clientes e parceiros</span>
+                    <h2>Quem confiou, aprovou</h2>
+                </div>
+                <div class="approvals-carousel">
+                    <button type="button" class="approvals-arrow prev" aria-label="Anterior"><i class="fas fa-arrow-left"></i></button>
+                    <div class="approvals-track">
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/sebrae.png" alt="SEBRAE"></div><span>SEBRAE</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/apexbrasil.png" alt="ApexBrasil"></div><span>APEXBRASIL</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/fiepa.png" alt="FIEPA"></div><span>FIEPA</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/rme.png" alt="Rede Mulher Empreendedora"></div><span>RME</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/xinguaca.png" alt="Xinguaça"></div><span>XINGUAÇA</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/belvion.png" alt="Belvion"></div><span>BELVION</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/amazonconsult.png" alt="AmazonConsult"></div><span>AMAZONCONSULT</span></div>
+                        <div class="approval-item"><div class="approval-avatar"><img src="assets/aprovacoes/amazonglobal.png" alt="Amazon Global"></div><span>AMAZON GLOBAL</span></div>
+                    </div>
+                    <button type="button" class="approvals-arrow next" aria-label="Próximo"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. AUTORIDADE -->
+        <section class="talk-section alt" id="lucelia">
+            <div class="container authority-grid">
+                <div class="authority-photo">
+                    <img src="assets/11.jpg" alt="Lucélia Guedes palestrando em evento" loading="lazy">
+                </div>
+                <div class="authority-text">
+                    <span class="section-kicker">Quem conduz o COMEX TALK</span>
+                    <h2>Lucélia Guedes</h2>
+                    <p>Há 18 anos conectando empresas, produtos e serviços ao mercado internacional. Lucélia já viu de perto os erros que fazem empresas desistirem de exportar e o que separa quem fecha o primeiro contrato de quem fica pelo caminho.</p>
+                    <p>Administradora, mestre pela Universidade Federal do Pará, especialista em Comércio Exterior e Gestão de Marketing, com formação no Japão (JICA) e em Malta. Atuou com Governo do Pará, ApexBrasil, Sebrae, FIEPA e UEPA, e em programas como PEIEX, ELAS EXPORTAM e Mulheres Globais (RME).</p>
+                    <div class="founder-stats">
+                        <div class="stat-item"><strong>+20.000</strong><span>horas de consultoria prestada</span></div>
+                        <div class="stat-item"><strong>+30</strong><span>países conectados</span></div>
+                        <div class="stat-item"><strong>+1000</strong><span>empresas capacitadas</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. PARA QUEM É -->
+        <section class="talk-section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Para quem é</span>
+                    <h2>O COMEX TALK é para você?</h2>
+                </div>
+                <div class="fit-grid">
+                    <div class="fit-card animate-card">
+                        <h3>É para você se…</h3>
+                        <ul>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Tem uma pequena ou média empresa, ou é MEI, e quer vender para fora</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Nunca exportou e não sabe por onde começar</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Já tentou, mas travou em preço, documentos ou compradores</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Vende produtos ou serviços e quer pensar global</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Quer aprender com quem já fez, e não com teoria</li>
+                        </ul>
+                    </div>
+                    <div class="fit-card not animate-card">
+                        <h3>Não é para você se…</h3>
+                        <ul>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Procura uma fórmula mágica de vender sem se preparar</li>
+                            <li><i class="fas fa-xmark" aria-hidden="true"></i> Não tem interesse em levar sua empresa ao mercado internacional</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. OFERTA -->
+        <section class="talk-section alt" id="oferta">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Inscrição</span>
+                    <h2>Garanta sua vaga no COMEX TALK</h2>
+                    <p>Tudo o que você precisa para dar o primeiro passo na exportação, em um só lugar.</p>
+                </div>
+                <div class="offer-box">
+                    <div class="offer-stack">
+                        <h3>Você recebe:</h3>
+                        <ul>
+                            <li><i class="fas fa-check" aria-hidden="true"></i><span>COMEX TALK completo: 3 módulos<small>Da decisão de exportar ao plano de exportação</small></span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i><span>Diagnóstico de exportação<small>Descubra em que fase sua empresa está</small></span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i><span>E-book “Exportar, você também pode”<small>Para consultar sempre que precisar</small></span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i><span>Certificado de conclusão</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i><span>6 meses de acesso<small>Reveja as aulas no seu ritmo</small></span></li>
+                        </ul>
+                    </div>
+                    <div class="course-featured-buy">
+                        <span class="course-price-label">Investimento</span>
+                        <p class="course-price"><small>12x de</small> R$ 34,13</p>
+                        <p class="course-price-alt">ou R$ 330,00 à vista</p>
+                        <p class="course-price-day">Cerca de <strong>R$ 1,83 por dia</strong> durante os 6 meses de acesso</p>
+                        <a href="https://pay.kiwify.com.br/RzFb3Nn" target="_blank" rel="noopener" class="buy-now course-buy js-checkout">Garantir minha vaga</a>
+                        <span class="course-secure"><i class="fas fa-lock" aria-hidden="true"></i> Pagamento seguro via Kiwify</span>
+                        <p class="offer-date-note"><i class="fas fa-calendar-day" aria-hidden="true"></i> COMEX TALK: 20 de dezembro, às 9h</p>
+                    </div>
+                </div>
+
+                <div class="guarantee-box">
+                    <div class="guarantee-seal"><strong>7</strong><span>dias</span></div>
+                    <div>
+                        <h3>Risco zero para você</h3>
+                        <p>Você tem 7 dias de garantia incondicional. Se achar que o COMEX TALK não é para você, basta pedir o reembolso e devolvemos 100% do valor. Sem perguntas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FAQ: quebra de objeções -->
+        <section class="talk-section" id="faq">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-kicker">Dúvidas frequentes</span>
+                    <h2>Ainda tem alguma dúvida?</h2>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>Quando acontece o COMEX TALK?</summary>
+                        <p>Dia 20 de dezembro (domingo), às 9h, horário de Brasília. As informações de acesso são enviadas por e-mail logo após a inscrição.</p>
+                    </details>
+                    <details>
+                        <summary>Nunca exportei. Serve para mim?</summary>
+                        <p>Sim. O COMEX TALK foi pensado para quem está começando e mostra o caminho da exportação do zero, em etapas.</p>
+                    </details>
+                    <details>
+                        <summary>Minha empresa é pequena (ou sou MEI). Faz sentido?</summary>
+                        <p>Faz. Exportar não é privilégio de empresa grande. O primeiro módulo trata exatamente disso: como pequenas empresas podem se preparar para o mercado internacional.</p>
+                    </details>
+                    <details>
+                        <summary>Preciso falar inglês?</summary>
+                        <p>Não. Todo o conteúdo é em português, e você aprende o caminho da exportação sem precisar falar inglês para começar.</p>
+                    </details>
+                    <details>
+                        <summary>Por quanto tempo tenho acesso?</summary>
+                        <p>Você tem 6 meses de acesso para assistir no seu ritmo e rever as aulas quantas vezes quiser.</p>
+                    </details>
+                    <details>
+                        <summary>Tem certificado?</summary>
+                        <p>Sim. Ao concluir, você recebe um certificado de conclusão.</p>
+                    </details>
+                    <details>
+                        <summary>E se eu não gostar?</summary>
+                        <p>Você tem 7 dias de garantia. Basta pedir o reembolso pela Kiwify ou pelo e-mail luceliaguedescomex@gmail.com e devolvemos 100% do valor.</p>
+                    </details>
+                    <details>
+                        <summary>Qual a diferença entre o COMEX TALK e a consultoria?</summary>
+                        <p>O COMEX TALK ensina o caminho da exportação para você aplicar no seu ritmo. A <a href="consultoria.html">consultoria COMEX IN COMPANY</a> é personalizada: a Lucélia trabalha diretamente sobre o produto, os mercados e os desafios da sua empresa.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. CTA FINAL -->
+        <section class="cta-final talk-cta" id="contato">
+            <div class="container cta-box">
+                <div>
+                    <span class="section-kicker light">Dia 20 de dezembro</span>
+                    <h2>Daqui a um ano, você vai querer ter começado hoje</h2>
+                    <p>Sua empresa não precisa ser grande para pensar global. Precisa estar preparada. Dê o primeiro passo agora.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="https://pay.kiwify.com.br/RzFb3Nn" target="_blank" rel="noopener" class="cta-button js-checkout">Garantir minha vaga</a>
+                    <a href="https://wa.me/5511985487713?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20COMEX%20TALK%20do%20dia%2020." class="cta-button whatsapp-button" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i> Tirar dúvida</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <h3>Lucélia Guedes <span>COMEX</span></h3>
+            <p>Internacionalização, exportação e estratégia para crescimento.</p>
+            <p class="footer-legal">
+                <a href="mailto:luceliaguedescomex@gmail.com">luceliaguedescomex@gmail.com</a> · (11) 98548-7713
+            </p>
+            <p class="footer-legal">
+                <a href="termos.html">Termos de Uso</a> · <a href="privacidade.html">Política de Privacidade</a>
+            </p>
+            <p class="footer-legal">&copy; 2026 Lucélia Guedes COMEX. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão fixo no celular -->
+    <div class="sticky-buy" id="stickyBuy">
+        <div class="sticky-buy-info"><strong>COMEX TALK · 20/12 às 9h</strong>12x de R$ 34,13</div>
+        <a href="#oferta" class="cta-button">Garantir vaga</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Contagem regressiva — horário de Brasília. Ajuste a hora do evento aqui.
+        (function () {
+            var target = new Date('2026-12-20T09:00:00-03:00').getTime();
+            var box = document.getElementById('countdown');
+            if (!box) return;
+            var els = {};
+            box.querySelectorAll('[data-unit]').forEach(function (el) { els[el.dataset.unit] = el; });
+            function pad(n) { return String(n).padStart(2, '0'); }
+            var timer;
+            function tick() {
+                var diff = target - Date.now();
+                if (diff <= 0) {
+                    box.innerHTML = '<div class="countdown-item" style="flex:1"><strong>É hoje!</strong></div>';
+                    clearInterval(timer);
+                    return;
+                }
+                var s = Math.floor(diff / 1000);
+                els.dias.textContent = pad(Math.floor(s / 86400));
+                els.horas.textContent = pad(Math.floor(s % 86400 / 3600));
+                els.min.textContent = pad(Math.floor(s % 3600 / 60));
+                els.seg.textContent = pad(s % 60);
+            }
+            tick();
+            timer = setInterval(tick, 1000);
+        })();
+
+        // Botão fixo: aparece depois do hero e some na seção de oferta
+        (function () {
+            var bar = document.getElementById('stickyBuy');
+            var hero = document.getElementById('top');
+            var offer = document.getElementById('oferta');
+            if (!bar || !hero || !offer || !('IntersectionObserver' in window)) return;
+            var heroVisible = true, offerVisible = false;
+            function update() { bar.classList.toggle('show', !heroVisible && !offerVisible); }
+            new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(hero);
+            new IntersectionObserver(function (e) { offerVisible = e[0].isIntersecting; update(); }).observe(offer);
+        })();
+
+        // Meta Pixel: registra o clique para o checkout
+        document.querySelectorAll('.js-checkout').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (window.fbq) fbq('track', 'InitiateCheckout', {content_name: 'COMEX TALK', value: 330.00, currency: 'BRL'});
+            });
+        });
+    </script>
+</body>
+</html>
